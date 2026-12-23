@@ -1,0 +1,6 @@
+{
+  // เว็บแบบไฟล์นิ่งบน Cloudflare Workers ยังไม่มีเซิร์ฟเวอร์ในต้นแบบ
+  "name": "khulom",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" }
+}
